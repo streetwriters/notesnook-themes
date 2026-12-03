@@ -1,0 +1,212 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetwriters/notesnook-themes/main/schemas/v1.schema.json",
+  "name": "Things Dark",
+  "id": "things-dark",
+  "version": 1.2,
+  "license": "MIT",
+  "description": "A theme based on Things.",
+  "colorScheme": "dark",
+  "compatibilityVersion": 1,
+  "tags": [
+    "things",
+    "blue",
+    "minimal",
+    "dark"
+  ],
+  "authors": [
+    {
+      "name": "Curtis"
+    }
+  ],
+  "scopes": {
+    "base": {
+      "primary": {
+        "accent": "#79a9ec",
+        "accentForeground": "#ffffff",
+        "paragraph": "#dadada",
+        "background": "#1c2127",
+        "border": "#35393e",
+        "heading": "#dadada",
+        "icon": "#bec6cf",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      },
+      "secondary": {
+        "accent": "#79a9ec",
+        "accentForeground": "#ffffff",
+        "paragraph": "#bec6cf",
+        "background": "#181c20",
+        "border": "#35393e",
+        "heading": "#bec6cf",
+        "icon": "#bec6cf",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      },
+      "disabled": {
+        "accent": "#79a9ec",
+        "accentForeground": "#ffffff",
+        "paragraph": "#5d6d7e",
+        "background": "#1c2127",
+        "border": "#35393e",
+        "heading": "#5d6d7e",
+        "icon": "#5d6d7e",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      },
+      "selected": {
+        "accent": "#79a9ec",
+        "accentForeground": "#ffffff",
+        "paragraph": "#dadada",
+        "background": "#2c313c",
+        "border": "#79a9ec",
+        "heading": "#dadada",
+        "icon": "#79a9ec",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      },
+      "error": {
+        "accent": "#fb464c",
+        "accentForeground": "#ffffff",
+        "paragraph": "#fb464c",
+        "background": "#3a2226",
+        "border": "#35393e",
+        "heading": "#fb464c",
+        "icon": "#fb464c",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      },
+      "success": {
+        "accent": "#44cf6e",
+        "accentForeground": "#ffffff",
+        "paragraph": "#44cf6e",
+        "background": "#1f3327",
+        "border": "#35393e",
+        "heading": "#44cf6e",
+        "icon": "#44cf6e",
+        "separator": "#35393e",
+        "placeholder": "#666666",
+        "hover": "#ffffff13",
+        "backdrop": "#0a0a0a66",
+        "shade": "#79a9ec1f",
+        "textSelection": "#79a9ec40"
+      }
+    },
+    "navigationMenu": {
+      "primary": {
+        "background": "#181c20",
+        "paragraph": "#bec6cf",
+        "icon": "#bec6cf",
+        "hover": "#ffffff13",
+        "heading": "#dadada"
+      },
+      "secondary": {
+        "background": "#181c20"
+      },
+      "selected": {
+        "background": "#2c313c",
+        "paragraph": "#dadada",
+        "icon": "#79a9ec",
+        "hover": "#ffffff13"
+      }
+    },
+    "list": {
+      "primary": {
+        "background": "#181c20",
+        "hover": "#ffffff13"
+      },
+      "selected": {
+        "background": "#2c313c",
+        "paragraph": "#dadada",
+        "heading": "#dadada",
+        "icon": "#79a9ec"
+      }
+    },
+    "titleBar": {
+      "primary": {
+        "background": "#181c20",
+        "paragraph": "#bec6cf",
+        "icon": "#bec6cf"
+      }
+    },
+    "statusBar": {
+      "primary": {
+        "background": "#181c20",
+        "paragraph": "#5d6d7e",
+        "icon": "#5d6d7e"
+      }
+    },
+    "editor": {
+      "primary": {
+        "background": "#1c2127"
+      },
+      "secondary": {
+        "background": "#282c34"
+      },
+      "selected": {
+        "background": "#2c313c"
+      }
+    },
+    "editorToolbar": {
+      "primary": {
+        "background": "#1c2127",
+        "icon": "#bec6cf",
+        "hover": "#ffffff13"
+      },
+      "selected": {
+        "icon": "#79a9ec",
+        "background": "#2c313c"
+      }
+    },
+    "editorSidebar": {
+      "primary": {
+        "background": "#181c20"
+      }
+    },
+    "dialog": {
+      "primary": {
+        "background": "#1c2127",
+        "border": "#3f3f3f"
+      }
+    },
+    "contextMenu": {
+      "primary": {
+        "background": "#181c20",
+        "border": "#3f3f3f",
+        "hover": "#ffffff13"
+      },
+      "selected": {
+        "background": "#79a9ec",
+        "paragraph": "#ffffff",
+        "icon": "#ffffff"
+      }
+    },
+    "sheet": {
+      "primary": {
+        "background": "#1c2127"
+      },
+      "selected": {
+        "paragraph": "#79a9ec"
+      }
+    }
+  }
+}
